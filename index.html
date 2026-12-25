@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Benny Reznik</title>
+<meta name="claude:search" content="Personal website of Benny Reznik, a senior software engineer in Haifa, Israel. Shows work experience, open source projects, skills and education, with a small interactive demo of reliable order messaging. Orange opening section, white below. Also called a portfolio, online resume or CV page.">
+<meta name="description" content="Benny Reznik, senior software engineer in Haifa. .NET backends, microservices and software architecture.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b1020);--ink:light-dark(#24122e,#f6eef8);--soft:light-dark(#5d4c67,#c6b5ce);--line:light-dark(#24122e,#6d5679);--hero:light-dark(#ff7a3d,#d9541a);--heroink:light-dark(#24122e,#160a1c);--plum:light-dark(#3a1b4a,#2c1538);--link:light-dark(#a83200,#ff9a69)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Onest,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(40px,6vw,84px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+h1,h2,h3,p,ul,dl,dd{margin:0}ul{padding:0;list-style:none}
+h1{font-size:clamp(44px,7vw,76px);line-height:1;font-weight:800;letter-spacing:-.035em}
+h2{font-size:clamp(30px,4vw,42px);line-height:1.08;font-weight:800;letter-spacing:-.025em;margin-bottom:clamp(24px,3vw,40px)}
+h3{font-size:21px;line-height:1.25;font-weight:700}
+a{color:var(--link);text-underline-offset:3px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.hero{background:var(--hero);color:var(--heroink);padding-top:14px}
+.hero a{color:inherit}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;margin-bottom:clamp(28px,5vw,64px)}
+nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:500;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 48px;align-items:end;margin-bottom:clamp(28px,4vw,48px)}
+.top p{font-size:clamp(19px,2vw,23px);line-height:1.4;max-width:34em}
+.demo{background:#24122e;color:#fff;border-radius:18px;padding:clamp(18px,3vw,32px)}
+.demo>p{color:#dccbe4;max-width:62ch;margin:6px 0 22px}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px}
+.st{position:relative;background:#fff;color:#24122e;border-radius:12px;padding:14px 16px;min-height:148px}
+.st+.st::before{content:"";position:absolute;left:-29px;top:50%;width:18px;height:18px;border:solid #ff7a3d;border-width:4px 4px 0 0;transform:translateY(-50%) rotate(45deg)}
+.st b{display:block}.st small{font-size:14px;color:#5d4c67}
+.st.off{background:#cbbdd2}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chips i{font-style:normal;font-weight:700;font-size:14px;background:#ff7a3d;border-radius:6px;padding:3px 9px}
+.chips i.done{background:#3a1b4a;color:#fff}
+.ctl{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:22px}
+button{font:inherit;font-weight:700;min-height:44px;padding:8px 18px;border-radius:10px;border:2px solid #fff;background:none;color:#fff;cursor:pointer}
+button.main{background:#ff7a3d;border-color:#ff7a3d;color:#24122e}
+button:hover{background:#fff;border-color:#fff;color:#24122e}
+output{flex:1 1 260px;font-weight:500}
+.job{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:8px 48px;padding:26px 0;border-top:2px solid var(--line)}
+.job p{color:var(--soft)}.job li{max-width:68ch}.job li+li{margin-top:10px}
+.proj{background:var(--plum);color:#fff}
+.proj .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px}
+.proj p{margin:8px 0 6px;color:#e6d9ec;max-width:58ch}
+.proj a{color:#ffab82;display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px}
+dt{font-weight:700;font-size:19px;margin-bottom:4px}dd{color:var(--soft)}
+.edu{border-top:2px solid var(--line);margin-top:44px;padding-top:28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 56px}
+.edu p{color:var(--soft)}
+footer{background:var(--hero);color:var(--heroink)}footer h2{margin-bottom:12px}
+footer a{color:inherit;font-weight:700;display:inline-flex;align-items:center;min-height:44px;font-size:20px}
+.links{display:flex;flex-wrap:wrap;gap:4px 36px;margin-top:8px}
+@media(max-width:720px){.top,.job,.proj .g,.sk,.edu{grid-template-columns:minmax(0,1fr)}.flow{grid-template-columns:minmax(0,1fr);gap:30px}.st{min-height:112px}.st+.st::before{left:50%;top:-24px;transform:translateX(-50%) rotate(135deg)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="in">
+<nav aria-label="Main"><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<div class="top">
+<h1>Benny Reznik</h1>
+<p>Senior software engineer in Haifa, Israel. I build .NET backends and microservices, and design them to stay correct when something fails.</p>
+</div>
+<section class="demo" aria-labelledby="dh">
+<h3 id="dh">Every order charged once, even when the broker goes down</h3>
+<p>Stop the message broker, place a few orders, then start it again. This is a simplified version of <a href="https://github.com/BennyReznik/Dapr_RabbitMQ_PubSub_Example">my Dapr and RabbitMQ example</a>.</p>
+<div class="flow">
+<div class="st"><b>Orders</b><small>Saved with an outbox</small><div class="chips" id="c0"></div></div>
+<div class="st" id="broker"><b>Message broker</b><small id="bs">Running</small><div class="chips" id="c1"></div></div>
+<div class="st"><b>Payments</b><small>Ignores repeats</small><div class="chips" id="c2"></div></div>
+</div>
+<div class="ctl"><button class="main" id="place">Place an order</button><button id="stop">Stop the broker</button><button id="dup">Send the last event again</button><output id="msg" aria-live="polite">3 orders placed, 3 charged.</output></div>
+</section>
+</div></header>
+
+<main>
+<section class="band" id="experience"><div class="in">
+<h2>Experience</h2>
+<article class="job"><div><h3>Spiral Solutions</h3><p>Senior Software Engineer<br>From 2021</p></div><ul>
+<li>Architect on Spiral's side for a centralized bet settings system, working with teams from other companies. Led it from an empty repo to rollout across six customer brands: two .NET APIs, message consumers, an Angular UI and an audit API.</li>
+<li>Worked with a team on outbox, retry and reconciliation services for failed wallet transactions, designed to prevent double charges.</li>
+<li>Built ASP.NET Core microservices on AWS with Dapr, RabbitMQ, Redis, Vault, Docker and Kubernetes.</li>
+<li>Led many features from pre-design to deployment, mentored engineers and taught a .NET course.</li></ul></article>
+<article class="job"><div><h3>CodeValue</h3><p>Senior Software Engineer<br>2019 to 2021</p></div><ul>
+<li>Developed Web APIs in .NET Core 3.1 and .NET 5, and containerized microservices on Docker and Kubernetes.</li>
+<li>Wrote reusable NuGet packages and built enterprise C#/WPF applications.</li></ul></article>
+<article class="job"><div><h3>Intergraph Israel Development Center</h3><p>C# Software Engineer and Scrum Master<br>2013 to 2019</p></div><ul>
+<li>As Scrum Master, led backend development of C# Web API and OData V4 services.</li>
+<li>Built WPF desktop applications, optimized SQL Server schemas and stored procedures, and wrote unit and integration tests.</li></ul></article>
+<article class="job"><div><h3>QualiTest</h3><p>QA Engineer<br>2012 to 2013</p></div><ul>
+<li>Verification and certification testing for flight-critical systems.</li></ul></article>
+</div></section>
+
+<section class="band proj" id="projects"><div class="in">
+<h2>Open source projects</h2>
+<div class="g">
+<article><h3>Job Tracker</h3><p>Keeps job applications, next steps and notes in one place, and lets your own AI check how well a job fits your resume. It runs on your computer. Built with .NET 10, Angular and SQLite.</p><a href="https://github.com/BennyReznik/JobTracker">Job Tracker on GitHub</a></article>
+<article><h3>InterviewPractice</h3><p>Practice for coding interviews, with tests, a debugger, spaced reviews and an AI tutor. Free, and runs locally on Windows, Mac and Linux.</p><a href="https://github.com/BennyReznik/InterviewPractice">InterviewPractice on GitHub</a></article>
+<article><h3>Dapr and RabbitMQ pub/sub</h3><p>Two .NET 10 services that exchange events reliably, with a transactional outbox, retries, duplicate protection and a dead-letter topic you can replay.</p><a href="https://github.com/BennyReznik/Dapr_RabbitMQ_PubSub_Example">Pub/sub example on GitHub</a></article>
+<article><h3>RAG with LangChain</h3><p>Answers questions about a made-up handbook in Python, with citations, or says it doesn't know. Includes an evaluation with unanswerable questions and a prompt injection.</p><a href="https://github.com/BennyReznik/rag-langchain-demo">RAG demo on GitHub</a></article>
+</div></div></section>
+
+<section class="band" id="skills"><div class="in">
+<h2>Skills and education</h2>
+<dl class="sk">
+<div><dt>Backend and architecture</dt><dd>C#, .NET 8 and 10, ASP.NET Core, REST APIs, OData, EF Core, microservices, domain-driven design</dd></div>
+<div><dt>Cloud and operations</dt><dd>AWS, Docker, Kubernetes, GitLab CI/CD, Azure DevOps, Grafana, Kibana, Application Insights</dd></div>
+<div><dt>Messaging and data</dt><dd>Dapr, RabbitMQ, Redis, HashiCorp Vault, SQL Server, stored procedures</dd></div>
+<div><dt>Ways of working</dt><dd>Specification-driven development with nWave, AI-assisted development with Claude Code, Git, Postman</dd></div>
+</dl>
+<div class="edu">
+<div><h3>B.Sc. in Information Technologies</h3><p>Haifa University, 2008 to 2012</p></div>
+<div><h3>Software Architecture Certification</h3><p>DevOpsExperts. Covers microservices, evolutionary architecture, AI system design, cloud resilience and monitoring.</p></div>
+<div><h3>Languages</h3><p>Hebrew (native), English (fluent)</p></div>
+</div></div></section>
+</main>
+
+<footer class="band" id="contact"><div class="in"><h2>Contact</h2><p>The best way to reach me is a message on LinkedIn. My code is on GitHub.</p><p class="links"><a href="https://www.linkedin.com/in/benny-reznik-%F0%9F%87%AE%F0%9F%87%B1-0414a028/">Message me on LinkedIn</a><a href="https://github.com/BennyReznik">github.com/BennyReznik</a></p></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+let up=true,n=3,timer=0,ev=[1,2,3].map(id=>({id,at:2}));
+const say=t=>$('msg').textContent=t;
+const totals=()=>{const d=ev.filter(e=>e.at===2).length;return `${n} orders placed, ${d} charged${d<n?`, ${n-d} waiting safely`:''}.`};
+const draw=()=>{
+  for(const s of [0,1,2])$('c'+s).innerHTML=ev.filter(e=>e.at===s).slice(-8).map(e=>`<i class="${s===2?'done':''}">#${e.id}</i>`).join('');
+  $('broker').classList.toggle('off',!up);$('bs').textContent=up?'Running':'Stopped';
+  $('stop').textContent=up?'Stop the broker':'Start the broker';
+};
+const tick=()=>{
+  timer=0;if(!up)return;
+  let dup=false;
+  ev=ev.filter(e=>{if(e.copy&&e.at===1){dup=true;return false}return true});
+  ev.forEach(e=>{if(e.at<2)e.at++});
+  draw();say(dup?`Repeat ignored. ${totals()}`:totals());run();
+};
+const run=()=>{if(!timer&&up&&ev.some(e=>e.at<2))timer=setTimeout(tick,800)};
+$('place').onclick=()=>{ev.push({id:++n,at:0});draw();say(totals());run()};
+$('stop').onclick=()=>{up=!up;draw();say((up?'Broker is back. ':'Broker stopped. ')+totals());run()};
+$('dup').onclick=()=>{
+  const d=ev.filter(e=>e.at===2).pop();
+  if(!up)return say('Start the broker first, then send the event again.');
+  if(ev.some(e=>e.copy))return;
+  ev.push({id:d.id,at:1,copy:true});draw();say(`Order #${d.id} sent to Payments a second time.`);run();
+};
+draw();
+}
+</script>
+</body>
+</html>
