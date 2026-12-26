@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Benny Reznik</title>
-<meta name="claude:search" content="Personal website of Benny Reznik, a senior software engineer in Israel. Shows work experience, open source projects, skills and education, with a small interactive demo of reliable order messaging. Orange opening section, white below. Also called a portfolio, online resume or CV page.">
+<meta name="claude:search" content="Personal website of Benny Reznik, a senior software engineer in Israel. Shows work experience, open source projects, skills and education, with a small interactive demo of reliable order messaging and two project videos. Orange opening section, white below. Also called a portfolio, online resume or CV page.">
 <meta name="description" content="Benny Reznik, senior software engineer in Israel. .NET backends, microservices and software architecture.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -59,6 +59,7 @@ footer{background:var(--hero);color:var(--heroink)}footer h2{margin-bottom:12px}
 footer a{color:inherit;font-weight:700;display:inline-flex;align-items:center;min-height:44px;font-size:20px}
 .about{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:8px 48px}.about p{font-size:19px;max-width:64ch}.about p+p{margin-top:16px}#about{padding-bottom:0}
 .job li b{display:block}.job li+li{margin-top:18px!important}
+.proj video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:12px;background:#0d1522}.proj small{display:block;margin:8px 0 16px;font-size:14px;color:#cdb9d6}
 .proj .lead{margin:-20px 0 32px}
 .links{display:flex;flex-wrap:wrap;gap:4px 36px;margin-top:8px}
 @media(max-width:720px){.about,.top,.job,.proj .g,.sk,.edu{grid-template-columns:minmax(0,1fr)}.flow{grid-template-columns:minmax(0,1fr);gap:30px}.st{min-height:112px}.st+.st::before{left:50%;top:-24px;transform:translateX(-50%) rotate(135deg)}}
@@ -116,8 +117,8 @@ footer a{color:inherit;font-weight:700;display:inline-flex;align-items:center;mi
 <h2>Open source projects</h2>
 <p class="lead">I built Job Tracker and InterviewPractice with Claude Code. Both are free and run on your own computer.</p>
 <div class="g">
-<article><h3>Job Tracker</h3><p>Keeps job applications, next steps, notes and commute times in one place. Paste a job link into the built-in chat, and your own AI checks how well it fits your resume. A job board page lists open jobs from the companies you choose. Built with ASP.NET Core on .NET 10, Angular and SQLite, with an MCP server so AI apps can use it.</p><a href="https://github.com/BennyReznik/JobTracker">Job Tracker on GitHub</a></article>
-<article><h3>InterviewPractice</h3><p>Practice for technical interviews: coding problems grouped by pattern, written questions about AI, and system design questions answered with a diagram. Has a test runner, a debugger, an AI tutor, and reviews that bring problems back later. Built with C# and JavaScript, for Windows, Mac and Linux.</p><a href="https://github.com/BennyReznik/InterviewPractice">InterviewPractice on GitHub</a></article>
+<article><video controls playsinline preload="none" width="1280" height="720" poster="videos/job-tracker.jpg" aria-label="Job Tracker video guide"><source src="videos/job-tracker.mp4" type="video/mp4"><a href="videos/job-tracker.mp4">Watch the video</a></video><small>Video guide, 3:20, no sound</small><h3>Job Tracker</h3><p>Keeps job applications, next steps, notes and commute times in one place. Paste a job link into the built-in chat, and your own AI checks how well it fits your resume. A job board page lists open jobs from the companies you choose. Built with ASP.NET Core on .NET 10, Angular and SQLite, with an MCP server so AI apps can use it.</p><a href="https://github.com/BennyReznik/JobTracker">Job Tracker on GitHub</a></article>
+<article><video controls playsinline preload="none" width="1280" height="720" poster="videos/interview-practice.jpg" aria-label="InterviewPractice video guide"><source src="videos/interview-practice.mp4" type="video/mp4"><a href="videos/interview-practice.mp4">Watch the video</a></video><small>Video guide, 4:18, no sound</small><h3>InterviewPractice</h3><p>Practice for technical interviews: coding problems grouped by pattern, written questions about AI, and system design questions answered with a diagram. Has a test runner, a debugger, an AI tutor, and reviews that bring problems back later. Built with C# and JavaScript, for Windows, Mac and Linux.</p><a href="https://github.com/BennyReznik/InterviewPractice">InterviewPractice on GitHub</a></article>
 <article><h3>Dapr and RabbitMQ pub/sub</h3><p>Two .NET 10 services where placing an order charges a payment once, even when things fail. Shows a transactional outbox, retries with backoff, duplicate protection, and a dead-letter topic whose events can be replayed. Runs with Docker only.</p><a href="https://github.com/BennyReznik/Dapr_RabbitMQ_PubSub_Example">Pub/sub example on GitHub</a></article>
 <article><h3>RAG with LangChain</h3><p>A Python demo that answers questions about a made-up handbook, with citations, or says it doesn't know. Includes an evaluation with unanswerable questions and a prompt injection.</p><a href="https://github.com/BennyReznik/rag-langchain-demo">RAG demo on GitHub</a></article>
 </div></div></section>
